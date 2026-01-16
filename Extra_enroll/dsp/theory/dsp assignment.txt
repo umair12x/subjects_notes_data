@@ -1,0 +1,11 @@
+DSP Assignment #2
+
+Explain Correlation of Discrete-Time Signals with it's applications  also
+Write at least 10 domains where digital signal processing is used and explain its applications and functionality in them
+
+•include examples, diagrams(where applicable), formulas 
+
+•The assignment should be in hand written form
+•The assignment is part of final exam Syllabus 
+
+•Submission Deadline 26-12-2025
